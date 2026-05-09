@@ -8,6 +8,11 @@ Profissional com background em **Comunicação Social** e **Desenvolvimento Web*
 
 ## 🏛️ Experiência
 
+**Ministério da Agricultura e Pecuária**
+- Chefe de Aquisição e Logística da SFA-DF — Cargo Comissionado (2024–2025)
+- Responsável por licitações, compras e gestão administrativa
+- Agente Administrativo — Apoio administrativo (2024)
+
 **Senado Federal — Jornal do Senado**
 - Desenvolvimento da versão animada, impressa, HTML e PDF do Jornal do Senado
 - Desenvolvimento e manutenção do site e portal do Jornal do Senado
@@ -20,13 +25,18 @@ Profissional com background em **Comunicação Social** e **Desenvolvimento Web*
 
 ## 🛠️ Stack & Ferramentas
 
-**Linguagens & Banco de Dados**
+**Linguagens & Frontend**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Banco de Dados**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **Backend & Automação**
 
@@ -39,9 +49,16 @@ Profissional com background em **Comunicação Social** e **Desenvolvimento Web*
 
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![CorelDRAW](https://img.shields.io/badge/CorelDRAW-00A550?style=for-the-badge&logo=coreldraw&logoColor=white)
 ![Premiere](https://img.shields.io/badge/Premiere-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 
-**Vibe Coding**
+**Sistemas & Gestão Pública**
+
+![SEI](https://img.shields.io/badge/SEI-005CA9?style=for-the-badge&logo=gov.br&logoColor=white)
+![SCDP](https://img.shields.io/badge/SCDP-005CA9?style=for-the-badge&logoColor=white)
+![SCVA](https://img.shields.io/badge/SCVA-005CA9?style=for-the-badge&logoColor=white)
+
+**Vibe Coding & IA**
 
 ![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
@@ -88,6 +105,7 @@ Acredito que o futuro do desenvolvimento está na **colaboração entre humanos 
 ## 📬 Vamos conversar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-nascimento-06210766/)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/andrenascimento5)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561981326448)
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreluiz.negociosonline@gmail.com)
 [![Site](https://img.shields.io/badge/Energia%20Compartilhada-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://energiacompartilhada.com)
@@ -95,4 +113,3 @@ Acredito que o futuro do desenvolvimento está na **colaboração entre humanos 
 ---
 
 *Aberto a oportunidades de vibe coding, desenvolvimento full stack e projetos que movem o mundo para frente.* ⚡
-"# andrenascimentodf" 
